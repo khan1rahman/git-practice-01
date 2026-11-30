@@ -69,3 +69,5 @@ git commit -m "update from EC2 branch"
 7. Push branch to GitHub
 git push -u origin abdul_ec2
 
+# on branch instance01 on new ubuntu instance
+
